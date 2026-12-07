@@ -1,0 +1,218 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "lastUpdated": "2024-12-07",
+    "author": "Miles HR Team"
+  },
+  "policies": [
+    {
+      "id": "section_1",
+      "title": "1. Introduction",
+      "order": 1,
+      "content": "This document outlines the comprehensive policy framework governing all aspects of Mile's internship program. These policies are designed to ensure a consistent, fair, and productive experience for both interns and hosting teams across all departments.",
+      "subsections": [
+        {
+          "id": "section_1_1",
+          "title": "1.1 Purpose",
+          "content": "The purpose of this policy document is to establish clear guidelines and expectations for the Mile internship program. This framework ensures that all stakeholders - interns, managers, and HR - have access to consistent information and processes."
+        },
+        {
+          "id": "section_1_2",
+          "title": "1.2 Scope",
+          "content": "This policy applies to all interns across all departments, locations, and program types at Mile. This includes summer interns, co-op students, part-time interns, and remote interns working from different geographical locations."
+        },
+        {
+          "id": "section_1_3",
+          "title": "1.3 Policy Ownership",
+          "content": "The Talent Acquisition team owns and maintains this policy document. Questions about interpretation or application should be directed to your HR Business Partner or the Internship Program Manager."
+        }
+      ]
+    },
+    {
+      "id": "section_2",
+      "title": "2. Policy Overview",
+      "order": 2,
+      "content": "Mile's internship program is governed by several core principles that guide all policy decisions. These principles ensure alignment with company values while maintaining flexibility to meet diverse needs.",
+      "subsections": [
+        {
+          "id": "section_2_1",
+          "title": "2.1 Core Principles",
+          "content": "All internship policies are built upon four core principles: (1) Learning First - ensuring interns have meaningful growth opportunities, (2) Fair Treatment - consistent application of policies regardless of department, (3) Compliance - adherence to all applicable labor laws and regulations, (4) Transparency - clear communication of expectations and processes."
+        },
+        {
+          "id": "section_2_2",
+          "title": "2.2 Policy Hierarchy",
+          "content": "This policy operates within the following hierarchy: (1) National and State Labor Laws take precedence over all company policies, (2) Company Policies provide organization-wide standards, (3) Department Guidelines offer additional specific requirements where needed, (4) Team Practices must align with but not contradict higher-level policies."
+        },
+        {
+          "id": "section_2_3",
+          "title": "2.3 Policy Updates",
+          "content": "Policies are reviewed annually and updated as needed. Major changes are communicated to all current interns and managers via email at least 30 days before implementation. The most current version is always available on the internal HR portal."
+        }
+      ]
+    },
+    {
+      "id": "section_3",
+      "title": "3. Eligibility Requirements",
+      "order": 3,
+      "content": "This section outlines the eligibility criteria for participating in Mile's internship program. All candidates must meet these minimum requirements to be considered for an internship position.",
+      "subsections": [
+        {
+          "id": "section_3_1",
+          "title": "3.1 Academic Requirements",
+          "content": "Interns must be currently enrolled in an accredited educational institution pursuing a degree or certificate. Candidates must have completed at least one full academic year (two semesters or three quarters) of post-secondary education before starting their internship. A minimum cumulative GPA of 3.0 on a 4.0 scale is preferred but not required."
+        },
+        {
+          "id": "section_3_2",
+          "title": "3.2 Work Authorization",
+          "content": "All interns must have legal authorization to work in the country where the internship takes place. For US positions, this means being a US citizen, permanent resident, or holding appropriate visa authorization (OPT, CPT, H-1B, etc.). International students on F-1 visas must have completed their OPT or CPT authorization requirements."
+        },
+        {
+          "id": "section_3_3",
+          "title": "3.3 Background Requirements",
+          "content": "All internship offers are contingent upon successful completion of a background check. This may include verification of educational credentials, employment history, and criminal record where permitted by law. Background checks begin after a verbal offer is accepted."
+        },
+        {
+          "id": "section_3_4",
+          "title": "3.4 Skill Requirements",
+          "content": "Specific skill requirements vary by position and are detailed in individual internship postings. However, all candidates should demonstrate strong communication skills, basic professional competencies, and the ability to work effectively in a team environment. Technical positions may require demonstrated proficiency in relevant tools and technologies."
+        }
+      ]
+    },
+    {
+      "id": "section_4",
+      "title": "4. Application and Selection Process",
+      "order": 4,
+      "content": "The application and selection process ensures fair, consistent evaluation of all candidates while identifying individuals who will thrive in Mile's collaborative environment.",
+      "subsections": [
+        {
+          "id": "section_4_1",
+          "title": "4.1 Application Process",
+          "content": "Applications are submitted through Mile's career portal at careers.mile.com. Required materials include a resume, cover letter, and transcript. Some positions may require additional materials such as a portfolio, writing sample, or code repository link. Applications are accepted during designated intake periods announced on the careers page."
+        },
+        {
+          "id": "section_4_2",
+          "title": "4.2 Selection Criteria",
+          "content": "Candidates are evaluated based on the following criteria: (1) Academic performance and relevant coursework, (2) Skills match with position requirements, (3) Experience (academic projects, prior work, leadership activities), (4) Cultural fit and alignment with Mile values, (5) Communication skills demonstrated throughout the process."
+        },
+        {
+          "id": "section_4_3",
+          "title": "4.3 Interview Process",
+          "content": "The interview process typically consists of two to three rounds: (1) HR screening call (30 minutes), (2) Hiring manager interview (45-60 minutes), (3) Team interview (30-45 minutes) with potential team members. Some roles may include technical assessments or case studies."
+        },
+        {
+          "id": "section_4_4",
+          "title": "4.4 Offer and Acceptance",
+          "content": "Successful candidates receive a formal offer letter via email, detailing position, compensation, start date, and internship duration. Candidates have 10 business days to respond. Offers become official upon signed acceptance. Once accepted, candidates receive onboarding materials and pre-arrival assignments."
+        }
+      ]
+    },
+    {
+      "id": "section_5",
+      "title": "5. Compensation and Benefits",
+      "order": 5,
+      "content": "Mile is committed to providing competitive compensation that reflects the value interns bring to the organization while remaining accessible to candidates from diverse backgrounds.",
+      "subsections": [
+        {
+          "id": "section_5_1",
+          "title": "5.1 Compensation Structure",
+          "content": "Interns are paid hourly based on their year of study and technical vs. non-technical role. Hourly rates are reviewed annually and benchmarked against market data. Payment is made every two weeks via direct deposit. Overtime pay applies for hours exceeding 40 in a workweek."
+        },
+        {
+          "id": "section_5_2",
+          "title": "5.2 Hours and Schedule",
+          "content": "Standard internship hours are 40 hours per week (8 hours/day, 5 days/week). Flexible scheduling may be arranged with manager approval. Core hours of 10 AM to 3 PM are preferred for team collaboration. Part-time interns (20 hours/week) are available for eligible candidates."
+        },
+        {
+          "id": "section_5_3",
+          "title": "5.3 Paid Time Off",
+          "content": "Full-time interns accrue paid time off at a rate of 1.25 days per month of employment (15 days/year equivalent). This includes sick leave and personal days. PTO must be approved by the manager at least 48 hours in advance, except for illness."
+        },
+        {
+          "id": "section_5_4",
+          "title": "5.4 Additional Benefits",
+          "content": "All interns receive: (1) Commuter benefits (transit subsidy or parking allowance), (2) Access to company facilities (gym, cafeteria, lounge areas), (3) Mentorship program pairing with experienced employees, (4) Networking events and social activities, (5) Potential for full-time conversion based on performance."
+        }
+      ]
+    },
+    {
+      "id": "section_6",
+      "title": "6. Workplace Policies",
+      "order": 6,
+      "content": "All Mile workplace policies apply to interns during their employment. This section highlights the most relevant policies for interns.",
+      "subsections": [
+        {
+          "id": "section_6_1",
+          "title": "6.1 Code of Conduct",
+          "content": "All interns are expected to adhere to Mile's Code of Conduct, which includes maintaining professional behavior, respecting colleagues, protecting confidential information, and avoiding conflicts of interest. Violations may result in disciplinary action up to and including termination of the internship."
+        },
+        {
+          "id": "section_6_2",
+          "title": "6.2 Confidentiality",
+          "content": "Interns may have access to confidential business information including trade secrets, customer data, and strategic plans. All such information must be protected and used only for authorized business purposes. The confidentiality obligation continues after the internship ends."
+        },
+        {
+          "id": "section_6_3",
+          "title": "6.3 Remote Work Policy",
+          "content": "Intern work arrangements (in-office, remote, hybrid) are determined by the hiring manager based on role requirements. Remote interns must maintain regular communication with their team, attend virtual meetings as scheduled, and be available during core hours. Equipment and internet reimbursement may be provided."
+        },
+        {
+          "id": "section_6_4",
+          "title": "6.4 Health and Safety",
+          "content": "Mile maintains a safe work environment for all employees and interns. This includes following safety protocols, reporting hazards or injuries immediately, and participating in emergency evacuation procedures. First aid stations and emergency contacts are available in all offices."
+        }
+      ]
+    },
+    {
+      "id": "section_7",
+      "title": "7. Performance Management",
+      "order": 7,
+      "content": "Mile's performance management system ensures interns receive regular feedback, guidance, and opportunities for professional growth throughout their internship.",
+      "subsections": [
+        {
+          "id": "section_7_1",
+          "title": "7.1 Goal Setting",
+          "content": "Within the first week, interns work with their manager to establish specific, measurable goals for the internship period. Goals should align with team objectives and provide opportunities for skill development. Goals are documented and reviewed mid-internship."
+        },
+        {
+          "id": "section_7_2",
+          "title": "7.2 Feedback Process",
+          "content": "Feedback is provided through: (1) Weekly check-ins with manager (formal or informal), (2) Mid-point review (formal written evaluation at week 6-8), (3) Final review (comprehensive evaluation in the last week), (4) 360-degree feedback from team members (optional but encouraged)."
+        },
+        {
+          "id": "section_7_3",
+          "title": "7.3 Performance Ratings",
+          "content": "Final performance is rated on a 5-point scale: Exceptional (exceeds all expectations), Strong (consistently meets and often exceeds), Satisfactory (meets expectations), Developing (partially meets expectations), and Unsatisfactory (does not meet expectations). Ratings inform conversion decisions and future references."
+        },
+        {
+          "id": "section_7_4",
+          "title": "7.4 Conversion to Full-Time",
+          "content": "Top-performing interns may receive conversion offers to full-time positions. Conversion decisions are based on: (1) Final performance rating, (2) Team fit and business need, (3) Availability of suitable roles. Interns are typically notified of conversion decisions 2-4 weeks before their internship ends."
+        }
+      ]
+    },
+    {
+      "id": "section_8",
+      "title": "8. Conclusion",
+      "order": 8,
+      "content": "Mile's internship program represents a significant investment in developing future talent. These policies are designed to create a positive, productive experience that benefits both the intern and the organization.",
+      "subsections": [
+        {
+          "id": "section_8_1",
+          "title": "8.1 Policy Contact",
+          "content": "For questions about this policy document, please contact: (1) Your immediate manager for role-specific questions, (2) HR Business Partner for policy interpretation, (3) Internship Program Manager for program-related inquiries, (4) Talent Acquisition for application process questions."
+        },
+        {
+          "id": "section_8_2",
+          "title": "8.2 Policy Exceptions",
+          "content": "Exceptions to these policies require written approval from the Director of Talent Acquisition. Exception requests should include: (1) Specific policy or section requesting exception, (2) Business justification, (3) Expected duration of exception, (4) Risk mitigation measures."
+        },
+        {
+          "id": "section_8_3",
+          "title": "8.3 Acknowledgment",
+          "content": "By accepting an internship offer, interns acknowledge they have read, understood, and agree to abide by all policies outlined in this document. This acknowledgment is recorded in the onboarding system."
+        }
+      ]
+    }
+  ]
+}
